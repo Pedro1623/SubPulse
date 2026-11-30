@@ -1,0 +1,8 @@
+{
+    "name": "Netflix",
+    "price": 71.90,
+    "billing_cycle": "Monthly",
+    "renewal_day" : 1,
+    "category" : "Streaming",
+    "is_active": true
+}
